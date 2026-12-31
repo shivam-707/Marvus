@@ -1,0 +1,5 @@
+fastmcp==4.2.11
+numpy==2.5.5
+openai==3.69.1
+python-dotenv==1.2.4
+requests==2.34.2
