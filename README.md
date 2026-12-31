@@ -41,15 +41,12 @@ knowledge_base/*.txt
 ## Setup
 
 ```powershell
-cd "D:\shivam\AI Assistant"
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 Copy-Item .env.example .env
 ```
-
-Update `.env` with your model provider details.
 
 For Ollama, install the models named in `.env`, then start Ollama. Example:
 
@@ -89,7 +86,3 @@ rag.py                       Chunking and vector retrieval
 mcp_servers/utilityServer.py MCP utility tools
 knowledge_base/              Source documents
 ```
-
-## Resume Summary
-
-Built a Python AI assistant with streaming OpenAI-compatible chat, chained local/MCP tool execution, RAG with embeddings and cosine-similarity retrieval, source-cited policy answers, and persistent chat sessions.
