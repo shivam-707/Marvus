@@ -61,6 +61,18 @@ Run the assistant:
 ```powershell
 python simple_ai_assistant.py
 ```
+## Configuration
+
+| Variable | Purpose |
+|---|---|
+| `BASE_URL` | OpenAI-compatible API base URL |
+| `API_KEY` | API authentication key |
+| `MODEL` | Chat model name |
+| `EMBED_MODEL` | Embedding model name |
+| `DEBUG` | Enables tool/debug logging |
+| `KB_FOLDER` | Folder containing knowledge-base text files |
+| `VECTOR_STORE_FILE` | Cached embeddings file |
+| `CHAT_FOLDER` | Saved chat-history folder |
 
 ## Commands
 
